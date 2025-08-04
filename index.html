@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple HTML Form</title>
+</head>
+<body>
+    <h2>User Information Form</h2>
+    <form action="/submit">
+        <!-- Name Field -->
+        <label for="fname">Fist Name:</label><br>
+        <input type="text" id="fname" placeholder="Enter your First name" required><br><br>
+
+        <label for="lname">Last Name:</label><br>
+        <input type="text" id="lname" placeholder="Enter your Last name" required><br><br>
+
+        <!-- Date of Birth Field -->
+        <label for="dob">Date of Birth:</label><br>
+        <input  type="date" id="dob"><br><br>
+
+        <!-- Gender Selection -->
+        <label for="gender">Gender:</label><br>
+        <input type="radio" id="male" name="gender">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender">
+        <label for="female">Female</label><br><br>
+
+        <!-- Hobby Selection -->
+        <label for="Hobby">Hobby:</label><br>
+         <input id="Cricket" type="checkbox"> <label for="Cricket">Cricket</label>
+         <input id="Football" type="checkbox"> <label for="Footbal">Football</label>
+         <input id="Reading" checked type="checkbox"> <label for="Reading">Reading</label>
+         <input id="Cooking" disabled type="checkbox"> <label for="Cooking">Cooking</label><br><br>
+
+         <!-- Email Field -->
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" placeholder="Enter your email"><br><br>
+
+        <!-- Password Field -->
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" placeholder="Enter your password"><br><br>
+
+        <!-- Submit Button -->
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
+
